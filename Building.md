@@ -7,7 +7,10 @@ Desktop Testing with Maven
 
 Run OkHttp tests on the desktop with Maven. Running HTTP/2 and SPDY tests on the desktop uses Jetty-ALPN, which adds ALPN support to JDK 7 and JDK 8.
 
+在桌面平台基于运行OKHttp的测试。
+```
 mvn clean test
+```
 Desktop Testing without Maven
 If you're working in an IDE, or in another environment where Maven configuration isn't honored, you'll need to manually enable ALPN. Add this JVM flag for OpenJDK 8:
 
